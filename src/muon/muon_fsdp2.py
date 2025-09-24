@@ -10,10 +10,11 @@ import torch
 from torch.distributed.tensor import DTensor
 from torch.distributed import  gather, scatter
 from collections import deque
+from adamuon import AdaMuon
 
 __version__ = "0.3.0"
 
-__all__ = ["Muon"]
+__all__ = ["Muon", "AdaMuon"]
 
 
 
